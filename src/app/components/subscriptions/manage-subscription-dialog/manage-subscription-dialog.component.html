@@ -1,0 +1,23 @@
+<mat-dialog-content class="h-[500px]">
+  @if (isLoading) {
+    <div class="flex h-full items-center justify-center">
+      <mat-progress-spinner mode="indeterminate"></mat-progress-spinner>
+    </div>
+  }
+  @if (hasError) {
+    <p>There was a problem loading your subscription.</p>
+  }
+
+  <iframe
+    [src]="manageSubscriptionLink"
+    class="h-full w-full"
+    (load)="onLoaded($event)"
+    (error)="onError()"
+    [hidden]="isLoading"
+  ></iframe>
+</mat-dialog-content>
+<div mat-dialog-actions class="flex">
+  <button matDialogClose mat-raised-button color="primary" class="flex-1">
+    Close
+  </button>
+</div>

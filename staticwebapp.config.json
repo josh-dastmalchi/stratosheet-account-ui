@@ -1,0 +1,12 @@
+{
+  "navigationFallback": {
+    "rewrite": "index.html"
+  },
+  "mimeTypes": {
+    ".json": "text/json"
+  },
+  "globalHeaders": {
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.google.com https://www.gstatic.com ; frame-ancestors 'none'; form-action 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com ; font-src https://fonts.gstatic.com ; connect-src 'self' https://t.stratosheet.com; frame-src https://www.google.com",
+    "cache-control": "no-cache"
+  }
+}
